@@ -30,8 +30,9 @@ between participants and instructors.
 - **Location:** Wimberley, Texas, USA  
 - **Dates:** January 4–9, 2026  
 
-The school is supported by the **U.S. National Science Foundation (NSF)** under award
-[CHE-2534158](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2534158), with additional
+Sponsored by the National Science Foundation — Grant No.
+[CHE-2534158](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2534158) and
+[CHE-2338663](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2338663), with additional
 support from the **Texas Quantum Institute**. Any opinions, findings, and conclusions or
 recommendations expressed in these materials are those of the authors and do not necessarily
 reflect the views of the National Science Foundation.
